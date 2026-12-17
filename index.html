@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Köyden Aldım · Üreticiden doğrudan sofrana</title>
+<meta name="description" content="Köydeki küçük üreticiyle şehirdeki alıcıyı doğrudan buluşturan uygulama. Bal, fıstık, tıbbi bitkiler ve daha fazlası.">
+<meta property="og:title" content="Köyden Aldım">
+<meta property="og:description" content="Üreticiden doğrudan sofrana. Çok yakında.">
+<link rel="icon" href="icon.png">
+<style>
+  :root { --bg:#FBF6EC; --card:#fff; --ink:#2B2A24; --soft:#6B6558; --line:#E9E0CD; --green:#2F6B3C; --greenSoft:#E4F0E0; --gold:#8F5F05; --goldSoft:#FDF0CF; }
+  * { box-sizing:border-box; margin:0; padding:0 }
+  body { font:17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background:var(--bg); color:var(--ink) }
+  .wrap { max-width:1000px; margin:0 auto; padding:0 20px }
+  header { padding:20px 0; display:flex; align-items:center; gap:10px; font-weight:800; font-size:19px; color:var(--green) }
+  header img { width:38px; height:38px; border-radius:10px }
+  .soon { display:inline-block; background:var(--goldSoft); color:var(--gold); font-weight:700; font-size:14px; border-radius:99px; padding:5px 14px }
+  .hero { display:flex; gap:40px; align-items:center; padding:30px 0 60px; flex-wrap:wrap }
+  .hero > div { flex:1 1 380px }
+  h1 { font-size:clamp(34px,6vw,54px); line-height:1.12; margin:16px 0; letter-spacing:-.5px }
+  h1 span { color:var(--green) }
+  .lead { font-size:19px; color:var(--soft); max-width:520px }
+  .phone { width:min(280px,100%); border:9px solid var(--ink); border-radius:38px; display:block; margin:0 auto; background:var(--ink) }
+  .phone img { width:100%; display:block; border-radius:29px }
+  h2 { font-size:28px; margin-bottom:18px; text-align:center }
+  section { padding:36px 0 }
+  .cols { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:18px }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:24px }
+  .card h3 { margin-bottom:10px }
+  ol, ul { padding-left:22px }
+  li { margin:6px 0 }
+  .chips { display:flex; flex-wrap:wrap; gap:10px; justify-content:center; list-style:none; padding:0 }
+  .chips li { margin:0; background:var(--card); border:1px solid var(--line); border-radius:99px; padding:8px 18px; font-weight:600 }
+  .badge { background:var(--greenSoft); border-radius:18px; padding:28px; text-align:center }
+  footer { border-top:1px solid var(--line); margin-top:36px; padding:24px 0 40px; color:var(--soft); font-size:14px; text-align:center }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><img src="icon.png" alt="">Köyden Aldım</header>
+
+  <main>
+    <div class="hero">
+      <div>
+        <p class="soon">Çok yakında</p>
+        <h1>Üreticiden <span>doğrudan sofrana</span></h1>
+        <p class="lead">Köyden Aldım, köydeki küçük üreticiyle şehirde doğal beslenmek isteyen alıcıyı doğrudan buluşturmak için hazırlanıyor.</p>
+      </div>
+      <div><div class="phone"><img src="pazar.jpg" alt="Uygulamanın pazar ekranı, örnek ürünle"></div></div>
+    </div>
+
+    <section>
+      <h2>Nasıl çalışır?</h2>
+      <div class="cols">
+        <div class="card">
+          <h3>👩‍🌾 Üretici için 3 adım</h3>
+          <ol>
+            <li>Ürünün fotoğrafını çek.</li>
+            <li>Kilo fiyatını ve elindeki miktarı yaz.</li>
+            <li>Onayla, ürünün pazarda görünsün.</li>
+          </ol>
+        </div>
+        <div class="card">
+          <h3>🧺 Alıcı için</h3>
+          <ul>
+            <li>Ürünün hasat yılını ve özelliklerini gör.</li>
+            <li>Kaç kilo istediğini seçip sipariş ver.</li>
+            <li>Üreticiyle uygulamadan mesajlaş.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Neler bulacaksın?</h2>
+      <ul class="chips">
+        <li>🍯 Bal</li><li>Antep fıstığı</li><li>Ceviz ve badem</li><li>🌿 Tıbbi bitkiler</li><li>🫒 Zeytin ve zeytinyağı</li>
+        <li>🧀 Süt ürünleri</li><li>Pekmez, reçel, salça</li><li>Bakliyat</li><li>🍎 Sebze ve meyve</li><li>🥚 Yumurta</li>
+      </ul>
+    </section>
+
+    <section>
+      <div class="badge">
+        <h2>🏅 Kaliteli Çiftçi rozeti</h2>
+        <p>Yorumu yalnızca ürünü teslim alanlar yazabilir. Alıcılarından yüksek puan alan üretici rozet kazanır.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>© 2026 Köyden Aldım</footer>
+</div>
+</body>
+</html>
